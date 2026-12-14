@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: conference-registration-2026
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: CONF_SECRET
+        generateValue: true

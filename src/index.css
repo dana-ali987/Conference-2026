@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  html[lang="ku"] {
+    font-family: "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  }
+  html[lang="en"] {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+}
